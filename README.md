@@ -15,6 +15,8 @@ Sie enthält nur die drei Mod-Dateien im richtigen Installationspfad. Die automa
 von der Plattform angebotenen Quellcodearchive sind kein Installationspaket.
 Eine separate `SHA256SUMS.txt` dient zum Prüfen des Downloads.
 
+[![ko-fi](https://ko-fi.com/img/githubbutton_sm.svg)](https://ko-fi.com/H5P82DEXYH)
+
 ## Funktionen
 
 - Blickrichtung und Gradzahl mit der nativen Kompassberechnung des Spiels.
